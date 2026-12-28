@@ -9,7 +9,7 @@
 ib-insync>=0.9.86
 
 # Data manipulation and analysis
-pandas>=3.1.0
+pandas>=3.1.2
 numpy>=1.26.0
 torch>=2.15.0
 
